@@ -72,7 +72,7 @@ Moving or renaming the monitored directory requires generating a new baseline.
 - Add automated unit tests with pytest and JSON baseline support.
 
 ## Credits
-<Idea inspired by the video "Hashing Algorithms + Coding up a File Integrity Monitor (FIM) | CYBER SECURITY PROJECTS" by <Josh Madakor>
+<Idea inspired by the video "Hashing Algorithms + Coding up a File Integrity Monitor (FIM) | CYBER SECURITY PROJECTS" by "Josh Madakor"
 
 ## License
 MIT
