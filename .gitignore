@@ -1,0 +1,6 @@
+baseline.txt
+fim.log
+FIM_files
+__pycache__/
+*.pyc
+.vscode/
