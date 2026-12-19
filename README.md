@@ -17,8 +17,8 @@ A command-line File Integrity Monitoring (FIM) utility written in Python that de
 
 ## Installation
 ```
-git clone <your-repository-url>
-cd <repository-folder>
+git clone  https://github.com/hiba2337/file-integrity-monitor.git
+cd file-integrity-monitor
 pip install -r requirements.txt
 ```
 
